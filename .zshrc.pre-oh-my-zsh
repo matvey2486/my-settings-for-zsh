@@ -1,0 +1,43 @@
+# Lines configured by zsh-newuser-install
+HISTFILE=~/.histfile
+HISTSIZE=996
+SAVEHIST=5000
+bindkey -e
+ZSH_THEME="agnoster"
+# End of lines configured by zsh-newuser-install
+
+
+	#################
+        ###  PLUGINS  ###
+	#################
+
+plugins=(
+    zsh-autosuggestions
+    colored-man-pages
+    zsh-completions
+    fast-syntax-highlighting
+)
+
+
+	#################
+        ###   ALIAS   ###
+        #################
+
+alias ..="cd .."
+alias ~="cd ~"
+
+alias ls="ls --color=auto"
+alias ll="ls -alF"
+
+
+alias findf="find . -type f -name"
+alias findd="find . -type d -name"
+
+alias c="clear"
+
+alias today='date +"%Y-%m-%d" +"%T"'
+alias shutdown="sudo shutdown -h now"
+alias reboot="sudo reboot"
+
+alias clean="sudo apt autoremove && sudo apt autoclean"
+
